@@ -1,6 +1,6 @@
 # Signet PHP SDK
 
-Licensing for PHP apps: Laravel, Symfony, scripts sold on CodeCanyon, plain PHP.
+[Signet](https://signetzero.com/) licensing for PHP apps: Laravel, Symfony, scripts sold on CodeCanyon, plain PHP.
 Activate a key, check it offline on every request, re-check it in the background,
 free the seat, and find updates. One file, no Composer dependencies: tokens are
 verified with PHP's built-in sodium extension.
