@@ -1,8 +1,28 @@
 {
-    "name": "signet/license",
+    "name": "signetzero/license",
     "description": "License checks and updates for PHP apps sold through Signet: activate, verify offline, re-check, deactivate, update.",
     "type": "library",
     "license": "MIT",
+    "keywords": [
+        "license",
+        "licensing",
+        "license-key",
+        "software-licensing",
+        "ed25519"
+    ],
+    "homepage": "https://signetzero.com/docs/sdks/php-sdk/",
+    "authors": [
+        {
+            "name": "Signet",
+            "email": "dev@signetzero.com",
+            "homepage": "https://signetzero.com"
+        }
+    ],
+    "support": {
+        "issues": "https://github.com/signetzero/signet-php/issues",
+        "source": "https://github.com/signetzero/signet-php",
+        "docs": "https://signetzero.com/docs/sdks/php-sdk/"
+    },
     "require": {
         "php": ">=8.1",
         "ext-curl": "*"
@@ -12,7 +32,9 @@
         "paragonie/sodium_compat": "Verifies license signatures on hosts without ext-sodium"
     },
     "autoload": {
-        "classmap": ["src/"]
+        "classmap": [
+            "src/"
+        ]
     },
     "scripts": {
         "test": "php tests/run.php"

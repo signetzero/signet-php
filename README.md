@@ -19,7 +19,7 @@ Copy `src/License.php` into your app and `require_once` it, or add this reposito
 
 ```json
 "repositories": [{ "type": "vcs", "url": "https://github.com/signetzero/signet-php" }],
-"require": { "signet/license": "^1.0" }
+"require": { "signetzero/license": "^1.0" }
 ```
 
 ## Quick start (a script or app served on a domain)
