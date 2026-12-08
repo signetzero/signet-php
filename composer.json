@@ -1,0 +1,20 @@
+{
+    "name": "signet/license",
+    "description": "License checks and updates for PHP apps sold through Signet: activate, verify offline, re-check, deactivate, update.",
+    "type": "library",
+    "license": "MIT",
+    "require": {
+        "php": ">=8.1",
+        "ext-curl": "*"
+    },
+    "suggest": {
+        "ext-sodium": "Verifies license signatures (bundled with most PHP builds)",
+        "paragonie/sodium_compat": "Verifies license signatures on hosts without ext-sodium"
+    },
+    "autoload": {
+        "classmap": ["src/"]
+    },
+    "scripts": {
+        "test": "php tests/run.php"
+    }
+}
