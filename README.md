@@ -14,13 +14,13 @@ every case in the kit's test vectors. Needs PHP 8.1+, `ext-curl` and `ext-sodium
 
 ## Install
 
-Copy `src/License.php` into your app and `require_once` it, or add this repository to
-`composer.json` and require the package:
+Install it with Composer from [Packagist](https://packagist.org/packages/signetzero/license):
 
-```json
-"repositories": [{ "type": "vcs", "url": "https://github.com/signetzero/signet-php" }],
-"require": { "signetzero/license": "^1.0" }
 ```
+composer require signetzero/license
+```
+
+You can also copy `src/License.php` into your app and `require_once` it.
 
 ## Quick start (a script or app served on a domain)
 
@@ -139,4 +139,9 @@ release builds.
 php tests/run.php     # the kit's test vectors, then the client against a scripted server
 ```
 
-Tested on PHP 8.1 and 8.3. The package name follows the product name once it is chosen.
+Tested on PHP 8.1 and 8.3.
+
+## Other languages
+
+Signet has SDKs for ten languages, all built on the same client spec: see
+[Signet SDKs](https://signetzero.com/docs/sdks/).
